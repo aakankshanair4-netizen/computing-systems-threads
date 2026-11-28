@@ -1,0 +1,9 @@
+workload,method,workers,min_s,median_s,max_s,speedup
+CPU,sequential,1,4.286,4.438,4.764,1.0
+CPU,threads,2,4.075,4.504,4.724,0.99
+CPU,threads,4,3.823,4.046,4.95,1.1
+CPU,processes,2,2.618,2.682,3.019,1.65
+CPU,processes,4,2.072,2.093,2.126,2.12
+IO,sequential,1,2.003,2.003,2.004,1.0
+IO,threads,4,0.503,0.503,0.503,3.98
+IO,threads,8,0.254,0.255,0.257,7.85
